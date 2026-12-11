@@ -1,7 +1,5 @@
 -- CampusAI Database Schema
-
-CREATE DATABASE IF NOT EXISTS campusai;
-USE campusai;
+-- Select or create the target database before importing this file.
 
 -- Roles: 'admin', 'student', 'faculty'
 CREATE TABLE `users` (

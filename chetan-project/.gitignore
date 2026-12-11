@@ -2,8 +2,10 @@
 .env
 
 # Cache and user-generated data
-cache/
-uploads/
+cache/*
+!cache/.htaccess
+uploads/*
+!uploads/.htaccess
 
 # Local database and PHP runtimes
 mysql/

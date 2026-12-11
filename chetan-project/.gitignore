@@ -1,0 +1,31 @@
+# Environment credentials
+.env
+
+# Cache and user-generated data
+cache/
+uploads/
+
+# Local database and PHP runtimes
+mysql/
+php/
+mariadb.zip
+
+# Runtime logs and generated database artifacts
+*.log
+*.pid
+*.sqlite
+*.sqlite3
+*.db
+database_full_backup.sql
+mysql_error.txt
+
+# OS-generated files
+Thumbs.db
+.DS_Store
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Node.js dependencies (if present)
+node_modules/

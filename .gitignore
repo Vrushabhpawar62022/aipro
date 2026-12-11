@@ -1,0 +1,33 @@
+# Environment credentials and local configuration
+.env
+**/.env
+
+# Local runtime data and generated files
+**/cache/
+**/uploads/
+**/mysql/
+**/php/
+**/node_modules/
+**/*.log
+**/*.log.*
+**/*.pid
+**/*.pid.*
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.tmp
+**/*.temp
+**/*.zip
+**/*.pdb
+**/*.exe
+**/*.dll
+**/*.so
+**/*.dylib
+**/mysql_error.txt
+**/database_full_backup.sql
+
+# Editor and operating-system files
+.vscode/
+**/.idea/
+**/Thumbs.db
+**/.DS_Store

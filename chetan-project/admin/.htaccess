@@ -1,0 +1,3 @@
+<Files "test_api.php">
+    Require all denied
+</Files>

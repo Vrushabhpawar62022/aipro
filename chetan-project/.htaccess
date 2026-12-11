@@ -1,0 +1,13 @@
+Options -Indexes
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(?:bat|db|log|md|ps1|py|sql|sqlite3?|zip)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(?:check_[^/]+|describe_documents|dump_schema|find_admin|get_[^/]+|mock_api|reset_pass|run_[^/]+|setup_database|test[^/]*|update_(?:admin|courses)|verify(?:_cert)?|whoami)\.php$">
+    Require all denied
+</FilesMatch>
